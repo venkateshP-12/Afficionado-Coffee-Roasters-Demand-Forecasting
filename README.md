@@ -23,4 +23,4 @@ python prep.py && python run_daily.py && python run_hourly.py && python run_fina
 | analysis.py | Metrics, KPIs, scenarios, figures |
 
 ## Key assumption
-The source file has no date column. Dates were reconstructed from row order (time-of-day resets 180 times → 181 days) and anchored to 1 Jan 2025.
+The source file has no date column. Dates were reconstructed from row order (time-of-day resets 180 times → 181 days) and anchored to 1 Deec 2026.
